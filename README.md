@@ -122,7 +122,6 @@ Format: `Status Sensor | Error | Kecepatan Motor Kiri & Kanan`
 ```
 ├── Program_Line_Follower/
 │   └── Program_Line_Follower.ino   # Program utama
-├── .gitignore                      # File yang diabaikan Git
 └── README.md                       # Dokumentasi ini
 ```
 
